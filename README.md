@@ -2,7 +2,9 @@
 
 Voice dictation for Android. A floating bubble: tap it, speak, and the transcribed text is ready to paste in any app.
 
-[Website](https://mickadoua.github.io/dixi/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/dixi) · [Apache-2.0](LICENSE)
+[Website](https://dixi.dm-consulting.tech/en/) · [Project page on dm-consulting.tech](https://www.dm-consulting.tech/en/open-source/dixi) · [Apache-2.0](LICENSE)
+
+[![The Dixi website: a soap bubble that swallows words](docs/website.jpg)](https://dixi.dm-consulting.tech/en/)
 
 <p>
   <img src="app/src/main/play/listings/en-US/graphics/phone-screenshots/01.png" width="24%" alt="Dixi screenshot 1">
@@ -34,7 +36,13 @@ Without a key, the app runs in demo mode: sample text, nothing leaves the phone.
 
 ## Install
 
-Dixi is not on Google Play yet, and no APK is published yet. For now, build it from source (below). Requires Android 8.0 (API 26) or later, with microphone access, an Internet connection and permission to display over other apps.
+Signed APK of the latest version: [`dixi.apk`](https://github.com/mickadoua/dixi/releases/latest/download/dixi.apk), also at https://www.dm-consulting.tech/downloads/dixi.apk. Each release also carries `dixi.apk.sha256`; check the file before installing:
+
+```sh
+sha256sum -c dixi.apk.sha256
+```
+
+Dixi is not on Google Play yet. You can also build it from source (below). Requires Android 8.0 (API 26) or later, with microphone access, an Internet connection and permission to display over other apps.
 
 ## Build
 

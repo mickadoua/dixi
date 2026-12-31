@@ -3,16 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>…</title>
-<meta name="description" content="">
+<title>Dixi</title>
+<!-- The website has moved. This page stays so that links already shared keep working. -->
+<link rel="canonical" href="https://dixi.dm-consulting.tech/">
+<script>
+var q = new URLSearchParams(location.search).get("lang") || navigator.language || "en";
+location.replace("https://dixi.dm-consulting.tech/" + (/^fr/i.test(q) ? "" : "en/"));
+</script>
+<meta http-equiv="refresh" content="1; url=https://dixi.dm-consulting.tech/">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css">
-<link rel="stylesheet" href="theme.css">
+<style>body{font:18px/1.6 system-ui,sans-serif;margin:20vh auto;max-width:32em;padding:0 24px}</style>
 </head>
 <body>
-<div id="app"><noscript><p style="padding:24px">This page needs JavaScript. Source and downloads: see the GitHub repository.</p></noscript></div>
-<script src="./ui.js"></script>
-<script src="content.js"></script>
-<script src="./app.js"></script>
+<p>The Dixi website has moved: <a href="https://dixi.dm-consulting.tech/en/">dixi.dm-consulting.tech/en</a>.</p>
+<p lang="fr">Le site de Dixi a changé d'adresse : <a href="https://dixi.dm-consulting.tech/">dixi.dm-consulting.tech</a>.</p>
 </body>
 </html>
